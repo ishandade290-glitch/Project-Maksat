@@ -1,6 +1,7 @@
 const express = require("express")
 const app = express()
 app.use(express.json())
+posts = [{id:1, name:"sadas"},{id:1, name:"sadas"},{id:1, name:"sadas"},{id:1, name:"sadas"}]
 
 app.get('/', (req, res) => { 
     res.send('Привет, мир!'); 
