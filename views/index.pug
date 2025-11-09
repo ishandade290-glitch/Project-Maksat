@@ -1,0 +1,22 @@
+doctype html
+html(lang="ru")
+  head
+    meta(charset="UTF-8")
+    meta(name="viewport", content="width=device-width, initial-scale=1.0")
+    title Список Фильмов
+    // Ссылка на ваш CSS, если он есть в папке public
+    // link(rel="stylesheet", href="/css/style.css") 
+  body
+    h1 Моя коллекция фильмов
+
+    if all_films.length > 0
+      ul
+        each film in all_films
+          li
+            strong #{film.title}
+            |  (#{film.year})
+            p
+              a(href=`/films/${film.id}`) Посмотреть детали
+    else
+      p Фильмов пока нет.
+      
