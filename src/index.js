@@ -15,10 +15,18 @@ app.get('/', (request, response) => {
 app.get('/films/:id', (request, response) => {
     const filmId = Number(request.params.id);
     const film_found = films.find(film => film.id === filmId);
+    
     if (!film_found) {
-        return response.status(404).send({ error: "Post not found" });
+        return response.status(404).render("error", { 
+            title: "404",
+            message: "Фильм не найден. Проверьте правильность ID." 
+        });
     }
-    response.send(film_found)
+
+    response.render("film_detail", {
+        title: film_found.title,
+        film: film_found 
+    });
 });
 app.post("/api/films", (req, res) => {
     const newFilm = {
