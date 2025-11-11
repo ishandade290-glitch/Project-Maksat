@@ -1,38 +1,19 @@
-doctype html
-html(lang="ru")
-  head
-    meta(charset="UTF-8")
-    meta(name="viewport", content="width=device-width, initial-scale=1.0")
-    title Каталог фильмов
-    link(rel="stylesheet", href="/css/style.css")
-  body
-    header
-      h1 Каталог фильмов
-      nav
-        a(href="/") Главная
-        a(href="/cart") Корзина
+extends layout
+include mixins/card
+ 
+block content
+  section.movies#movies
+    each film in all_films
+      .card(data-id=film.id)
+        img(src=film.poster, alt=film.title)
+        .card-content
+          h2= film.title
+          p= film.description
+          span.genre= film.genre.join(", ")
+          span.rating Rating: #{film.rating}
+          h2
+          .a-button-container
+            a(href=`/films/${film.id}` class="btn-details") Details
 
-    main
-      .film-cards
-        if all_films && all_films.length > 0
-          each film in all_films
-            .film-card
-              if film.poster
-                img(src=film.poster, alt=film.title)
-              else
-                img(src="https://via.placeholder.com/200x300?text=Нет+постера", alt="Нет постера")
-              .film-info
-                h2 
-                  a(href=`/films/${film.id}`) #{film.title}
-                p
-                  strong Год:
-                  |  #{film.year}
-                p
-                  strong Жанр:
-                  |  #{film.genre}
-                p
-                  strong Цена:
-                  |  #{film.price} TMT
-                a.buy-button(href=`/buy/${film.id}`) Купить
-        else
-          p Каталог пуст. Добавьте фильмы.
+    
+  

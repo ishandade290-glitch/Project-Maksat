@@ -1,0 +1,36 @@
+extends layout
+
+block content
+  link(rel="stylesheet", href="/css/cart.css")
+
+  .cart-container
+    h1 Ваша корзина
+
+    if cart.length
+      table.cart-table
+        thead
+          tr
+            th Название
+            th Количество
+            th Цена
+            th Действие
+        tbody
+          each item in cart
+            tr
+              td= item.title
+              td= item.quantity
+              td= item.price || "—"
+              td
+                form(action=`/cart/remove/${item.id}` method="POST")
+                  button(type="submit" class="btn-remove") Удалить
+
+      p.total
+        b Итого: #{total} TMT
+
+      .cart-actions
+        form(action="/cart/clear" method="POST")
+          button(type="submit" class="btn-clear") Очистить корзину
+        form(action="/cart/checkout" method="POST")
+          button(type="submit" class="btn-checkout") Оформить заказ
+    else
+      p.cart-empty Корзина пуста.

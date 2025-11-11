@@ -1,0 +1,11 @@
+header
+  nav.navbar
+    ul.nav-links
+      if user
+        li: a(href="/") Главная
+        li: a(href="/orders") Мои заказы
+        li: a(href="/cart") Корзина (#{cart.reduce((sum, item) => sum + item.quantity, 0)})
+        li: a(href="/logout") Выйти
+      else
+        li: a(href="/login") Вход
+        li: a(href="/register") Регистрация

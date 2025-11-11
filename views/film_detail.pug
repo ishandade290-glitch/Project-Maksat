@@ -1,28 +1,21 @@
-extends layout.pug
+extends layout
 
 block content
-  .details
-    h2 #{film.title}
-    p
-      strong Год: 
+  .film-container
+    img(src=`/media/${film.poster}`, alt=film.title)
+    
+    h1.film-title= film.title
+    p.film-description= film.description
+    p.film-info
+      strong Год выпуска: 
       | #{film.year}
-    p
-      strong Режиссер: 
-      | #{film.director}
-    p
-      strong Жанр: 
-      | #{film.genre}
-    
-    hr
-    
-    p
-      strong Описание: 
-      | #{film.description}
-      
-    h3
+    p.film-info
       strong Цена: 
-      | #{film.price} руб.
-      
-    a.buy-button(href=`/buy/${film.id}`) Купить фильм
-    p
-      a(href="/") Назад к каталогу
+      | #{film.price || "—"} TMT
+    if user
+      form(action=`/cart/add/${film.id}` method="POST" class="cart-form")
+        button(type="submit" class="btn-add") Добавить в корзину
+    else 
+      span.h10 Вы не регистрировались или не вошли аккаунт!
+    .back-link
+      a(href="/") ← Вернуться на главную

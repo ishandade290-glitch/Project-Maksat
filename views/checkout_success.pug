@@ -1,0 +1,23 @@
+extends layout
+
+block content
+  link(rel="stylesheet", href="/css/order.css")
+
+  .order-container
+    h1 Спасибо за ваш заказ!
+    .order-info
+      p
+        strong Номер заказа: 
+        | #{order.id}
+      p
+        strong Дата: 
+        | #{order.date}
+      p
+        strong Общая сумма: 
+        | #{order.total} TMT
+    h2 Товары:
+    ul.order-items
+      each item in order.items
+        li #{item.title} — Кол-во: #{item.quantity} — Цена: #{item.price || "—"} TMT
+    .back-link
+      a(href="/") ← Вернуться на главную

@@ -1,0 +1,92 @@
+[
+  {
+    "id": 1,
+    "userId": 2,
+    "items": [
+      {
+        "id": 3,
+        "title": "The Matrix",
+        "description": "A computer hacker learns about the true nature of his reality and his role in the war against its controllers.",
+        "year": 1999,
+        "price": 150,
+        "genre": [
+          "Sci-Fi",
+          "Action"
+        ],
+        "director": "Lana Wachowski, Lilly Wachowski",
+        "cast": [
+          "Keanu Reeves",
+          "Laurence Fishburne",
+          "Carrie-Anne Moss"
+        ],
+        "duration": 136,
+        "rating": 8.7,
+        "poster": "media/poster_3.png",
+        "trailer": "https://www.youtube.com/watch?v=vKQi3bBA1y8",
+        "quantity": 1
+      }
+    ],
+    "total": 150,
+    "date": "2025-11-11T14:39:40.307Z"
+  },
+  {
+    "id": 2,
+    "userId": 2,
+    "items": [
+      {
+        "id": 3,
+        "title": "The Matrix",
+        "description": "A computer hacker learns about the true nature of his reality and his role in the war against its controllers.",
+        "year": 1999,
+        "price": 150,
+        "genre": [
+          "Sci-Fi",
+          "Action"
+        ],
+        "director": "Lana Wachowski, Lilly Wachowski",
+        "cast": [
+          "Keanu Reeves",
+          "Laurence Fishburne",
+          "Carrie-Anne Moss"
+        ],
+        "duration": 136,
+        "rating": 8.7,
+        "poster": "media/poster_3.png",
+        "trailer": "https://www.youtube.com/watch?v=vKQi3bBA1y8",
+        "quantity": 1
+      }
+    ],
+    "total": 150,
+    "date": "2025-11-11T14:41:27.158Z"
+  },
+  {
+    "id": 3,
+    "userId": 2,
+    "items": [
+      {
+        "id": 3,
+        "title": "The Matrix",
+        "description": "A computer hacker learns about the true nature of his reality and his role in the war against its controllers.",
+        "year": 1999,
+        "price": 150,
+        "genre": [
+          "Sci-Fi",
+          "Action"
+        ],
+        "director": "Lana Wachowski, Lilly Wachowski",
+        "cast": [
+          "Keanu Reeves",
+          "Laurence Fishburne",
+          "Carrie-Anne Moss"
+        ],
+        "duration": 136,
+        "rating": 8.7,
+        "poster": "media/poster_3.png",
+        "trailer": "https://www.youtube.com/watch?v=vKQi3bBA1y8",
+        "quantity": 1
+      }
+    ],
+    "total": 150,
+    "date": "2025-11-11T16:02:05.041Z"
+  }
+]

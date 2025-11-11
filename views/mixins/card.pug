@@ -1,0 +1,12 @@
+mixin filmCard(film, user)
+  .card
+    img(src=`/media/${film.poster}`, alt=film.title)
+    h2= film.title
+    p= film.description
+    p Цена: #{film.price || "—"} TMT
+    if user
+      form(action=`/cart/add/${film.id}` method="POST" class="cart-form")
+        input(type="number" name="quantity" value="1" min="1")
+        button(type="submit") Добавить в корзину
+    else
+      span.h10 Вы не вошли в аккаунт
