@@ -1,18 +1,11 @@
 doctype html
-html(lang="ru")
+html
   head
-    meta(charset="UTF-8")
-    meta(name="viewport", content="width=device-width, initial-scale=1.0")
-    title #{title} | КиноМагазин
-    link(rel="stylesheet", href="/css/style.css") 
-
-
+    title Мой сайт фильмов
   body
-    header
-      h1
-        a(href="/") КиноМагазин
-      nav
-        a(href="/") Каталог
-    
-    main
-      block content
+    if user
+      p Привет, #{user.username}! 
+        a(href="/logout") Выйти
+    else
+    hr
+    block content

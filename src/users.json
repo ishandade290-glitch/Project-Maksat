@@ -1,0 +1,12 @@
+[
+  {
+    "id": 1,
+    "username": "admin",
+    "passwordHash": "$2b$10$examplehash1234567890"
+  },
+  {
+    "id": 2,
+    "username": "Maksat",
+    "passwordHash": "$2b$10$A8/IahFTBLZJqqa0oVkNAuKkRYhs2rrtyxkv1FEbPHBUaxuxJX/m."
+  }
+]
